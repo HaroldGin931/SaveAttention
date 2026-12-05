@@ -20,12 +20,12 @@ You turn on notifications for delivery updates. The deals come with them. On vac
 
 Connect the watch by USB. Open this project in OpenClaw with [`AGENTS.md`](AGENTS.md) and run `/skill save-my-attention`. Pair with **Harold's Stopwatch** in iPhone Bluetooth settings after flashing.
 
-- Tap **G2** for an older message or **G1** for a newer one. Hold **G1 for 2s** to mark ✔ or **G2 for 3s** to mark ✖. Hold both for **5s** to reset pairing.
+- Short press **G2** for the next older message or **G1** for the next newer one. Long press **G1** to mark ✔ or **G2** to mark ✖. Long press both together to reset pairing.
 - Reconnect by USB and run the skill again to use those marks to refine your rules.
 
 ### 简体中文
 
 用 USB 连上手表，把项目和 [`AGENTS.md`](AGENTS.md) 交给 OpenClaw，再运行 `/skill save-my-attention`。烧录后，在 iPhone 蓝牙里配对 **Harold's Stopwatch**。
 
-- 短按 **G2** 看旧一条，短按 **G1** 看新一条。长按 **G1 两秒**打 ✔，长按 **G2 三秒**打 ✖。两键同按 **五秒**重置配对。
+- 短按 **G2** 看旧一条，短按 **G1** 看新一条。长按 **G1** 打 ✔，长按 **G2** 打 ✖。同时长按两键重置配对。
 - 下次 USB 连线时再次运行技能，就能读出标记并调整规则。
